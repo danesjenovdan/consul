@@ -9,7 +9,7 @@ resources:
 images:
   - name: consul
     newName: rg.fr-par.scw.cloud/djnd/consul-novo-mesto
-    newTag: 'dc773502689913676fa83abb4db52b364774f395'
+    newTag: '3815ee495a94c22c1f5e87ac64e45dd6af8e8a09'
   # - name: consul-assets
   #   newName: rg.fr-par.scw.cloud/djnd/consul-assets
-  #   newTag: 'dc773502689913676fa83abb4db52b364774f395'
+  #   newTag: '3815ee495a94c22c1f5e87ac64e45dd6af8e8a09'
