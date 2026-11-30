@@ -9,7 +9,7 @@ resources:
 images:
   - name: consul
     newName: rg.fr-par.scw.cloud/djnd/consul-medvode
-    newTag: '76dc4a63c4ed53527e13284d441164e2b6fbea40'
+    newTag: 'd4926958edea29255077a28e8d36976b3553ffc4'
   # - name: consul-assets
   #   newName: rg.fr-par.scw.cloud/djnd/consul-assets
-  #   newTag: '76dc4a63c4ed53527e13284d441164e2b6fbea40'
+  #   newTag: 'd4926958edea29255077a28e8d36976b3553ffc4'
