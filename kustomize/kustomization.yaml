@@ -9,7 +9,7 @@ resources:
 images:
   - name: consul
     newName: rg.fr-par.scw.cloud/djnd/consul-nova-gorica
-    newTag: 'ca3f6a85a1bd2dd0b11fabe0f7773cc77906ee23'
+    newTag: '440bb0d36ee6d3c16fe3f16b9bd8d00f603d39af'
   # - name: consul-assets
   #   newName: rg.fr-par.scw.cloud/djnd/consul-assets
-  #   newTag: 'ca3f6a85a1bd2dd0b11fabe0f7773cc77906ee23'
+  #   newTag: '440bb0d36ee6d3c16fe3f16b9bd8d00f603d39af'
