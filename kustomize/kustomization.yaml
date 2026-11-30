@@ -9,4 +9,4 @@ resources:
 images:
   - name: consul
     newName: rg.fr-par.scw.cloud/djnd/consul-staging
-    newTag: 'df3da36c6c2db269a36c7764fc1eaa6a242ba99b'
+    newTag: 'c4d30e533a71dc5ef85b8bf1affc7253ee88f4f1'
