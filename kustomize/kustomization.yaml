@@ -9,7 +9,7 @@ resources:
 images:
   - name: consul
     newName: rg.fr-par.scw.cloud/djnd/consul-trebnje
-    newTag: '43232bc75629bef825767be139b54fd3ba48e6c9'
+    newTag: '3437b67b4a5129303a6bbfbd235e0d77eb737090'
   # - name: consul-assets
   #   newName: rg.fr-par.scw.cloud/djnd/consul-assets
-  #   newTag: '43232bc75629bef825767be139b54fd3ba48e6c9'
+  #   newTag: '3437b67b4a5129303a6bbfbd235e0d77eb737090'
