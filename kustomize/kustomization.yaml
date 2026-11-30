@@ -9,7 +9,7 @@ resources:
 images:
   - name: consul
     newName: rg.fr-par.scw.cloud/djnd/consul-rog
-    newTag: '7bbb3f88a316fff492623fdf9e8777f63474411e'
+    newTag: 'a3e0006a4897c1f62b1bba0745b4a33e668fd928'
   # - name: consul-assets
   #   newName: rg.fr-par.scw.cloud/djnd/consul-assets
-  #   newTag: '7bbb3f88a316fff492623fdf9e8777f63474411e'
+  #   newTag: 'a3e0006a4897c1f62b1bba0745b4a33e668fd928'
