@@ -9,7 +9,7 @@ resources:
 images:
   - name: consul
     newName: rg.fr-par.scw.cloud/djnd/consul-ankaran
-    newTag: '83f1a86b31c6082d83ad18e5c9c25a55c0b7233d'
+    newTag: '63b6b8f9e697ae5182ab9291761c6272bbe80921'
   # - name: consul-assets
   #   newName: rg.fr-par.scw.cloud/djnd/consul-assets
-  #   newTag: '83f1a86b31c6082d83ad18e5c9c25a55c0b7233d'
+  #   newTag: '63b6b8f9e697ae5182ab9291761c6272bbe80921'
