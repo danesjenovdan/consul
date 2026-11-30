@@ -11,7 +11,7 @@ jobs:
       - name: Check out the repo
         uses: actions/checkout@v3
 
-      # We are no longer deploying, PR-in, or building Maribor.
+      # We are no longer deploying, PR-ing, or building Maribor.
       # - name: pull-request-maribor
       #   uses: repo-sync/pull-request@v2
       #   with:
@@ -26,12 +26,13 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           pr_title: "Pulling ${{ github.ref }} into medvode-k8s"
 
-      - name: pull-request-koper
-        uses: repo-sync/pull-request@v2
-        with:
-          destination_branch: "koper-k8s"
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          pr_title: "Pulling ${{ github.ref }} into koper-k8s"
+      # We are no longer deploying, PR-ing, or building Koper.
+      # - name: pull-request-koper
+      #   uses: repo-sync/pull-request@v2
+      #   with:
+      #     destination_branch: "koper-k8s"
+      #     github_token: ${{ secrets.GITHUB_TOKEN }}
+      #     pr_title: "Pulling ${{ github.ref }} into koper-k8s"
 
       - name: pull-request-trebnje
         uses: repo-sync/pull-request@v2
@@ -88,17 +89,11 @@ jobs:
           destination_branch: "staging-k8s"
           github_token: ${{ secrets.GITHUB_TOKEN }}
           pr_title: "Pulling ${{ github.ref }} into staging-k8s"
-      
-      - name: pull-request-medvode-staging
-        uses: repo-sync/pull-request@v2
-        with:
-          destination_branch: "medvode-k8s-staging"
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          pr_title: "Pulling ${{ github.ref }} into medvode-k8s-staging"
 
-      - name: pull-request-dolina
-        uses: repo-sync/pull-request@v2
-        with:
-          destination_branch: "dolina-k8s"
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          pr_title: "Pulling ${{ github.ref }} into dolina-k8s"
+      # We are no longer deploying, PR-ing, or building Dolina.
+      # - name: pull-request-dolina
+      #   uses: repo-sync/pull-request@v2
+      #   with:
+      #     destination_branch: "dolina-k8s"
+      #     github_token: ${{ secrets.GITHUB_TOKEN }}
+      #     pr_title: "Pulling ${{ github.ref }} into dolina-k8s"

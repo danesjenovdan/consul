@@ -31,8 +31,8 @@ else:
       <li class="tabs-title is-active">
           <%= link_to "#tab-milestones" do %>
           <h3>
-              <%= t("budgets.investments.show.milestones_tab") %>
-              (<%= @investment.milestones.count %>)
+            <%= t("budgets.investments.show.milestones_tab") %>
+            (<%= @investment.milestones.by_locale.count %>)
           </h3>
           <% end %>
       </li>
